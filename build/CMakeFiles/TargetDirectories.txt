@@ -1,0 +1,3 @@
+D:/Projects/GameEngine/build/CMakeFiles/ECSEngine.dir
+D:/Projects/GameEngine/build/CMakeFiles/edit_cache.dir
+D:/Projects/GameEngine/build/CMakeFiles/rebuild_cache.dir

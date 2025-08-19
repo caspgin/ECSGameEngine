@@ -1,0 +1,8 @@
+[
+{
+  "directory": "D:/Projects/GameEngine/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1443~1.348\\bin\\Hostx86\\x86\\cl.exe  /nologo /TP -external:ID:\\Libraries\\SFML-3.0.0\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /FoCMakeFiles\\ECSEngine.dir\\src\\main.cpp.obj /FdCMakeFiles\\ECSEngine.dir\\ /FS -c D:\\Projects\\GameEngine\\src\\main.cpp",
+  "file": "D:\\Projects\\GameEngine\\src\\main.cpp",
+  "output": "CMakeFiles\\ECSEngine.dir\\src\\main.cpp.obj"
+}
+]
