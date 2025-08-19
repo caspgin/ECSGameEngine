@@ -2,7 +2,7 @@
 # C++ project files to ignore
 
 compile_commands.json
-
+.cache/
 
 # Executables
 *.exe
