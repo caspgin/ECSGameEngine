@@ -1,0 +1,60 @@
+
+# C++ project files to ignore
+
+compile_commands.json
+
+
+# Executables
+*.exe
+*.o
+*.obj
+
+# Libraries
+*.lib
+*.a
+*.so
+*.dylib
+
+# Build directories
+build/
+bin/
+Debug/
+Release/
+
+# CMake files
+# This is for CMake-generated files and build artifacts
+.cmake/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Visual Studio files (Windows)
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.user
+
+# Xcode files (macOS)
+*.xcodeproj/
+*.xcuserdatad/
+*.xcworkspace/
+build/
+DerivedData/
+
+# IDE specific files
+.vscode/ # VS Code settings
+.idea/   # CLion/IntelliJ
+*.swp    # Vim swap files
+
+# Operating System specific files
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# Doxygen documentation
+doc/
+
+# Logs and temporary files
+*.log
+*.tmp
