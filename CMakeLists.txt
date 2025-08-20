@@ -14,6 +14,23 @@ if(NOT SFML_FOUND)
 	message(FATAL_ERROR "SFML not found")
 endif()
 
-add_executable(${PROJECT_NAME} src/main.cpp)
+file(GLOB_RECURSE SOURCES_AND_HEADERS
+	"./src/Game/*.cpp"
+	"./src/entities/*.cpp"
+	"./src/entityManager/*.cpp"
+	"src/components/*.hpp"
+    "src/entities/*.hpp"
+    "src/entityManager/*.hpp"
+    "src/Game/*.hpp"
+)
+
+add_executable(${PROJECT_NAME} src/main.cpp ${SOURCES_AND_HEADERS})
+
+target_include_directories(${PROJECT_NAME} PUBLIC 
+	"./src/components"
+	"./src/entityManager"
+	"./src/entities"
+	"./src/Game"
+)
 
 target_link_libraries(${PROJECT_NAME} PUBLIC SFML::Graphics)

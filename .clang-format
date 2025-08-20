@@ -1,3 +1,17 @@
-BasedOnStyle: Google
+BasedOnStyle: LLVM
+
+AlignConsecutiveDeclarations:
+    Enabled: true
+    # AcrossEmptyLines: true
+    # AcrossComments: true
+
+AlignConsecutiveAssignments:
+    Enabled: true
+    # AcrossEmptyLines: true
+    # AcrossComments: true
+
+UseTab: Always
+TabWidth: 4
 IndentWidth: 4
-UseTab: Never
+
+PointerAlignment: Left
